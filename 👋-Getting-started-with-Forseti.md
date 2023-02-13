@@ -1,5 +1,4 @@
 # Welcome to the wiki for Forseti, your new modern moderation bot!
-***
 ## I am glad to see you've considered using Forseti as your potential new moderation bot! 
 
 ### This wiki will guide you through:
