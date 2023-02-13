@@ -10,7 +10,7 @@ Since then it has grown with more features and a more modern solution by using s
 * How to get started with the bot
 * How to set up the bot
 * How to use the moderation commands
-* **How to import Vortex mod logs**
+* **‼️How to import Vortex mod logs‼️**
 * How to use raid mode 
 * How to use the thread and forum post notification 
 * How to block invite links
