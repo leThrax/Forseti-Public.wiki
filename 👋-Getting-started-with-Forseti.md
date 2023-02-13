@@ -20,6 +20,7 @@ A huge inspiration for the features is [Vortex](https://github.com/jagrosh/Vorte
 ## Requirements
 
 * A discord server
+* Basic discord experience with roles, different channel types, threads and forum posts
 * Basic knowledge of using bots, especially slash commands
 * The will to read through this wiki and documentation
 
@@ -30,3 +31,8 @@ To invite Forseti to your server, either click on this [link](https://discord.co
 You need to have **Discord administrator rights** to invite Forseti to your server. 
 
 >Forseti will create its own role with granted admin rights to operate properly, make sure to put this role above most normal user roles, except for your moderation ones.
+
+## 2. Getting in-server help
+
+Use `/help` to choose one out of 10 different topics you want to get more information about. 
+It will give you a quick overview of the commands but also gives you the link to the corresponding wiki page for more detailed information.
