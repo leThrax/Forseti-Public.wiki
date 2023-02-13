@@ -1,9 +1,13 @@
 # Welcome to the wiki for Forseti, your new modern moderation bot!
 
 First some personal words from me: I am glad you've considered using Forseti as your potential new moderation bot!
+
 I've been working on this bot for over a year in my free time, besides working and finishing my informatics studies. 
+
 The idea of Forseti started with not being fully satisfied with the old moderation bot I was working with within a community of over 14000 users.
+
 The whole bot started as a simple and lightweight ticket bot, which would detect new threads or forum posts and inform the staff about them.
+
 Since then it has grown with more features and a more modern solution by using slash commands, buttons, and select interactions.
 
 ### This wiki will guide you through the following:
