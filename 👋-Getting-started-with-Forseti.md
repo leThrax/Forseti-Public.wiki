@@ -36,3 +36,20 @@ You need to have **Discord administrator rights** to invite Forseti to your serv
 
 Use `/help` to choose one out of 10 different topics you want to get more information about. 
 It will give you a quick overview of the commands but also gives you the link to the corresponding wiki page for more detailed information.
+Possible topics:
+* Setup and basics
+* Thread notification and channel exceptions
+* Raid mode
+* Clearing messages
+* Using strike punishments and adding muted roles
+* Using strikes, pardons and checking their current strikes
+* Vortex import
+* Banning and unbanning user
+* Muting and unmuting user
+* Blocking invite links
+
+## 3. Setup
+
+To start using any other commands you need to set up the bot with `/setup #channel @role [OPT: @role x4]`. 
+First choose a channel where you want to Forseti to log strikes, mutes, bans, invite blocks, cleared messages, or kicked users during raid mode.
+Then select at least one role that is allowed to use the admin features of the bot, which include all except `/check`. You can select up to 4 roles in case you have several stages in your moderation ladder. 
