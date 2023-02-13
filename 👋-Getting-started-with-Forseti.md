@@ -32,6 +32,8 @@ You need to have **Discord administrator rights** to invite Forseti to your serv
 
 >Forseti will create its own role with granted admin rights to operate properly, make sure to put this role above most normal user roles, except for your moderation ones.
 
+Make sure to give yourself a role with **Discord administrator rights** or you won't be able to use `/setup` later one!
+
 ## 2. Getting in-server help
 
 Use `/help` to choose one out of 10 different topics you want to get more information about. <br />
