@@ -6,7 +6,7 @@ The idea of Forseti started with not being fully satisfied with the old moderati
 The whole bot started as a simple and lightweight ticket bot, which would detect new threads or forum posts and inform the staff about them.<br />
 Since then it has grown with more features and a more modern solution by using slash commands, buttons, and select interactions.<br />
 
-A huge inspiration for the features is [Vortex](https://github.com/jagrosh/Vortex), if you want a more stable bot without slash commands please consider using this one and supporting Jagrosh!
+A huge inspiration for the features is [Vortex](https://github.com/jagrosh/Vortex) which I've been using for several years! If you want a more stable bot without slash commands please consider using this one and supporting Jagrosh!
 
 ### This wiki will guide you through the following:
 * How to get started with the bot
@@ -16,3 +16,5 @@ A huge inspiration for the features is [Vortex](https://github.com/jagrosh/Vorte
 * How to use raid mode 
 * How to use the thread and forum post notification 
 * How to block invite links
+
+## Requirements
