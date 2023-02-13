@@ -18,3 +18,12 @@ A huge inspiration for the features is [Vortex](https://github.com/jagrosh/Vorte
 * How to block invite links
 
 ## Requirements
+
+* A discord server
+* Basic knowledge of using bots, especially slash commands
+* The will to read through this wiki and documentation
+
+
+## 1. Invite Forseti
+
+To invite Forseti to your server, either click on this [link](https://discord.com/oauth2/authorize?client_id=941043705756917770&permissions=8&scope=applications.commands%20bot) to invite it to your server or search for it on the most-known bot pages! 
