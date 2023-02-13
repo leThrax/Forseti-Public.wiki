@@ -29,4 +29,4 @@ A huge inspiration for the features is [Vortex](https://github.com/jagrosh/Vorte
 To invite Forseti to your server, either click on this [link](https://discord.com/oauth2/authorize?client_id=941043705756917770&permissions=8&scope=applications.commands%20bot) to invite it to your server or search for it on the most-known bot pages!
 You need to have **Discord administrator rights** to invite Forseti to your server. 
 
-`Forseti will create its own role with granted admin rights to operate properly, make sure to put this role above most normal user roles, except for your moderation ones.`
+>Forseti will create its own role with granted admin rights to operate properly, make sure to put this role above most normal user roles, except for your moderation ones.
