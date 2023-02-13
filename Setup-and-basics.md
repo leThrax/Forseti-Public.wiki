@@ -7,3 +7,6 @@ Then select at least one role that is allowed to use the admin features of the b
 >You can select up to 4 roles in case you have several stages in your moderation ladder. <br />
 
 ### 2. Muted Role
+Before being able to use `/mute`, `/ban`, `/silentban`, and using the strike moderation features you have to set a dedicated muted role. <br />
+Use `/mute @role` to choose a role from your server that muted people will be assigned automatically when they reach a certain amount of strikes, or when you manually mute them. The role should restrict users from writing or seeing regular channels for it to work as a punishment. <br />
+>Make sure to put the muted role above the regular user roles, otherwise, it will not override them. <br />
