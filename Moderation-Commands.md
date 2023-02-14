@@ -18,7 +18,7 @@ Use `/add-strike-rule [strike-number] (OPT: [time] [result=mute] [result=ban] [r
 >* You can only choose either mute, ban, or permanent ban to be true. 
 >* If you select permanent ban to be true, you cannot set any time.
 
-A collection of allowed strikes:
+A collection of allowed strike rules:
 
 ![Screenshot_83](https://user-images.githubusercontent.com/51161912/218746513-8050b2a8-2d56-4d30-8e21-c8478d165dfc.png)
 
@@ -63,6 +63,7 @@ Example:
 ![Screenshot_88](https://user-images.githubusercontent.com/51161912/218750841-b3ed69fa-2646-4e80-85b5-b77e88351283.png)
 
 >You cannot strike any users with Discord admin rights, that you have specified to use the moderation tools of Forseti, and Forseti itself
+>You are also not allowed to mention a user twice.
 
 # 5. Muting And Unmuting A User
 
@@ -112,6 +113,6 @@ To undo your mistake easily, you can use `/pardon [reason] [@user] (OPT: [strike
 
 # 6. Strike, Mute, And Ban Logging
 
-Now that we've struck our first user, you will see that Forseit logs all strike activity thoroughly in your previously selected log channel. <br />
+Now that we've punished our first user, you will see that Forseit logs all strike activity thoroughly in your previously selected log channel. <br />
 
 When you use the bot often, you will see several icons being displayed
