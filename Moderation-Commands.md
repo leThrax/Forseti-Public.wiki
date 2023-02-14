@@ -31,7 +31,14 @@ A collection of allowed strikes:
 >Strikes 3 & 4 are missing, but have the same look as in the 2nd screenshot
 
 If you are not sure which settings you have already added, you can simply use get a list to get a handy list of your current settings. <br />
+
 Sometimes it can happen that you have set the wrong time, or a strike should results in a mute instead of a ban even though you wanted the opposite. In this case, you sadly have to delete all strike settings for now. A feature deleting a specific rule might be added in the future! 
 
-# 2. 
+# 2. Get your servers' strike settings
+
+If you want to check again which settings you currently have for your server, simply type `/display-strike-rules` and you will get a handy list with information about each setting with strike amount, mute or ban time, and permanent ban status.
+
+Example: 
+
+![Screenshot_87](https://user-images.githubusercontent.com/51161912/218747662-7b97f6d4-3c17-4292-9e13-2d2c63f9aae8.png)
 
