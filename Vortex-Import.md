@@ -1,0 +1,1 @@
+# Importing Vortex logs to Forseti to continue using your old given strikes
