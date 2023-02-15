@@ -138,7 +138,7 @@ After that there are several icons indicating what has been logged:
 * `🔊` = Unmuted
 * `🔨` = Banned
 * `🩹` = Unbanned
-* `♥️` = Pardoned
+* `❤️` = Pardoned
 * `📖`= Message cleared
 
 Furthermore, you will also see the person who struck, banned, unbanned, muted, or unmuted the user, and of course, the user who has been punished, always with Name and Discord ID. <br />
