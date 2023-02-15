@@ -73,6 +73,10 @@ In those situations, you can use `/mute [reason] [@user] to mute them for an ind
 * `[reason]` State your reason for the mute here. This is the reason Forseti will log into your log channel and DM it to the muted user
 * `[@user]` The user you want to mute. As with /strike, you can simply @ them or just use the Discord ID. 
 
+Example: 
+
+![Screenshot_92](https://user-images.githubusercontent.com/51161912/219019470-0778da74-f52d-4481-800d-ef16e41f04c1.png)
+
 >For now only a single user can be muted at a time. Since this is a fairly rare command to be executed I left away more extensive coding for muting more than one user at a time.
 >The mute is indefinite, the bot will **NEVER** automatically unmute a user. Use /unmute for that
 
@@ -88,6 +92,10 @@ In this case, you want to use `/ban [reason] [@user]` to ban a user infinitely f
 
 * `[reason]` State your reason for the ban here. This is the reason Forseti will log into your log channel and DM it to the banned user
 * `[@user]` The user you want to ban. As with /strike, you can simply @ them or just use the Discord ID. 
+
+Example:
+
+![Screenshot_91](https://user-images.githubusercontent.com/51161912/219019421-28879d6a-d38a-483f-86d5-af3e5f32a145.png)
 
 >As with /mute, this is a rare-used command and therefore you can only ban one user at a time.
 >If you want to ban multiple users at once, use /strike and give them the number of strikes that would lead to a permanent ban.
@@ -109,10 +117,37 @@ To undo your mistake easily, you can use `/pardon [reason] [@user] (OPT: [strike
 * `[@user]` The user you want to pardon strikes from. As with /strike, you can simply @ them or just use the Discord ID. 
 * `[strike number]` Optionally you can select the number of strikes you want to pardon. If not stated, Forseti will pardon one single strike by default
 
+Example:
+
+![Screenshot_89](https://user-images.githubusercontent.com/51161912/219019131-4fd27509-f543-4246-9695-97cbb32bc6fe.png)
+
 >Beware that you can only maximally pardon as many strikes as the person has.
 
 # 6. Strike, Mute, And Ban Logging
 
 Now that we've punished our first user, you will see that Forseit logs all strike activity thoroughly in your previously selected log channel. <br />
 
-When you use the bot often, you will see several icons being displayed
+When you use the bot often, you will see several icons being displayed, here's a quick overview:
+
+Every log will begin with the time in the following format `uuuu/mm/dd HH:mm:ss`
+
+After that there are several icons indicating what has been logged:
+
+* `⚠️` = Strike
+* `🔇` = Muted
+* `🔊` = Unmuted
+* `🔨` = Banned
+* `🩹` = Unbanned
+* `♥️` = Pardoned
+* `📖`= Message cleared
+
+Furthermore, you will also see the person who struck, banned, unbanned, muted, or unmuted the user, and of course, the user who has been punished, always with Name and Discord ID. <br />
+
+In the second line, the time of the mute or ban will be displayed. If the strike does not result in a mute or ban, or the user has been muted/unmuted or banned/unbanned with the respective slash commands it will display the reason. <br />
+
+With every strike, Forseti will also display the old and the new amount of strikes of that user. <br />
+
+Here is an example log: 
+
+![Screenshot_90](https://user-images.githubusercontent.com/51161912/219019038-4fd60e10-ca73-4a8c-b59c-8f923f813ef2.png)
+
