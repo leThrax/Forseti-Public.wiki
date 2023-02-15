@@ -1,4 +1,4 @@
-### Setting Up Strike Punishment Rules, Using Strikes, Pardoning, Muting, And Banning Users
+### 2. Setting Up Strike Punishment Rules, Using Strikes, Pardoning, Muting, And Banning Users
 
 # 1. Adding Strike Punishment Rules
 
@@ -123,7 +123,7 @@ Example:
 
 >Beware that you can only maximally pardon as many strikes as the person has.
 
-# 6. Strike, Mute, And Ban Logging
+# 8. Strike, Mute, And Ban Logging
 
 Now that we've punished our first user, you will see that Forseit logs all strike activity thoroughly in your previously selected log channel. <br />
 
