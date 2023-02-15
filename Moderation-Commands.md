@@ -1,6 +1,6 @@
-### 2. Setting Up Strike Punishment Rules, Using Strikes, Pardoning, Muting, And Banning Users
+# 3. Setting Up Strike Punishment Rules, Using Strikes, Pardoning, Muting, And Banning Users
 
-# 1. Adding Strike Punishment Rules
+## 1. Adding Strike Punishment Rules
 
 Do keep your server properly moderated with Forseti you can add individual strike rules for your server <br />
 Use `/add-strike-rule [strike-number] (OPT: [time] [result=mute] [result=ban] [result=permanent-ban])` to add a single strike rule to your server <br />
@@ -34,7 +34,7 @@ If you are not sure which settings you have already added, you can simply [get a
 
 Sometimes it can happen that you have set the wrong time, or a strike should results in a mute instead of a ban even though you wanted the opposite. In this case, you sadly have to delete all strike settings for now. A feature deleting a specific rule might be added in the future! 
 
-# 2. Get Your Servers' Strike Settings
+## 2. Get Your Servers' Strike Settings
 
 If you want to check again which settings you currently have for your server, simply type `/display-strike-rules` and you will get a handy list with information about each setting with strike amount, mute or ban time, and permanent ban status.
 
@@ -42,13 +42,13 @@ Example:
 
 ![Screenshot_87](https://user-images.githubusercontent.com/51161912/218747662-7b97f6d4-3c17-4292-9e13-2d2c63f9aae8.png)
 
-# 3. Delete Your Servers' Strike Settings
+## 3. Delete Your Servers' Strike Settings
 
 Mistakes happen, or you maybe even want to change your strike rules. If that's the case you can start anew by deleting your settings with `/delete-strike-settings`
 
 >Keep in mind that this will delete **ALL** of your settings, not just a single rule.
 
-# 4. Striking A User
+## 4. Striking A User
 
 It happens that a user misbehaves, intentionally or not, but some actions have consequences, especially when they are harmful to your hard-built-up server, community, and other users. <br />
 Once you have set strike rules you can strike up to 5 users with `/strike [reason] [@user1] (OPT: [@user 4x]` [strike number]). <br />
@@ -65,7 +65,7 @@ Example:
 >You cannot strike any users with Discord admin rights, that you have specified to use the moderation tools of Forseti, and Forseti itself
 >You are also not allowed to mention a user twice.
 
-# 5. Muting And Unmuting A User
+## 5. Muting And Unmuting A User
 
 Sometimes you just don't want to hand out a strike, maybe another person's account got compromised and they have temporarily no access. <br />
 In those situations, you can use `/mute [reason] [@user]` to mute them for an indefinite time until they get in contact with you that they have recovered access to the account.
@@ -85,7 +85,7 @@ The additional fields are identical to `/mute`.
 
 >If you have struck a user falsely and they got muted and you decided to use /pardon, don't forget to use /unmute so they can talk in your server again!
 
-# 6. Banning, Silent-Banning, And Unbanning A User
+## 6. Banning, Silent-Banning, And Unbanning A User
 
 Sometimes you directly want to ban a user without handing out strikes first. <br />
 In this case, you want to use `/ban [reason] [@user]` to ban a user infinitely from your server with the given reason. 
@@ -108,7 +108,7 @@ The optional fields are the same as for `/ban`.
 
 >If you have struck a user falsely and they got banned and you decided to use /pardon, don't forget to use /unban so they can join your server again!
 
-# 7. Pardon a User
+## 7. Pardon a User
 
 It happens that in the heat, especially when a lot of users are writing rapidly, you accidentally strike a user that is innocent. <br />
 To undo your mistake easily, you can use `/pardon [reason] [@user] (OPT: [strike amount]` to remove strikes from the person. 
@@ -123,7 +123,7 @@ Example:
 
 >Beware that you can only maximally pardon as many strikes as the person has.
 
-# 8. Strike, Mute, And Ban Logging
+## 8. Strike, Mute, And Ban Logging
 
 Now that we've punished our first user, you will see that Forseit logs all strike activity thoroughly in your previously selected log channel. <br />
 
