@@ -68,7 +68,7 @@ Example:
 # 5. Muting And Unmuting A User
 
 Sometimes you just don't want to hand out a strike, maybe another person's account got compromised and they have temporarily no access. <br />
-In those situations, you can use `/mute [reason] [@user] to mute them for an indefinite time until they get in contact with you that they have recovered access to the account.
+In those situations, you can use `/mute [reason] [@user]` to mute them for an indefinite time until they get in contact with you that they have recovered access to the account.
 
 * `[reason]` State your reason for the mute here. This is the reason Forseti will log into your log channel and DM it to the muted user
 * `[@user]` The user you want to mute. As with /strike, you can simply @ them or just use the Discord ID. 
